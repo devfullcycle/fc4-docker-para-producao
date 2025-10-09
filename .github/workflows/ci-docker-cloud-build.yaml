@@ -92,6 +92,7 @@ jobs:
           summary: true
           sarif-file: sarif.output.json
 
+      # Se o repositório for público, é possível testar este recurso, caso contrário somente com organização ativa
       - name: Upload SARIF result
         id: upload-sarif
         if: ${{ github.event_name != 'pull_request' }}
